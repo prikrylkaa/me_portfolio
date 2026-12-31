@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://luciepavlik.cz/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://luciepavlik.cz/case-study/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://luciepavlik.cz/ugc/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://luciepavlik.cz/</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/"/></url>
+  <url><loc>https://luciepavlik.cz/en/</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/"/></url>
+  <url><loc>https://luciepavlik.cz/do-tymu.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/do-tymu.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/for-teams.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/for-teams.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/do-tymu.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/for-teams.html"/></url>
+  <url><loc>https://luciepavlik.cz/hotove-projekty.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/hotove-projekty.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/projects.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/projects.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/hotove-projekty.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/projects.html"/></url>
+  <url><loc>https://luciepavlik.cz/o-mne.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/o-mne.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/about.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/about.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/o-mne.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/about.html"/></url>
+  <url><loc>https://luciepavlik.cz/prace/palmapp.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/palmapp.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/palmapp.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/work/palmapp.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/palmapp.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/palmapp.html"/></url>
+  <url><loc>https://luciepavlik.cz/prace/rankacy.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/rankacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/rankacy.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/work/rankacy.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/rankacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/rankacy.html"/></url>
+  <url><loc>https://luciepavlik.cz/prace/seznam.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/seznam.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/seznam.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/work/seznam.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/seznam.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/seznam.html"/></url>
+  <url><loc>https://luciepavlik.cz/prace/albert.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/albert.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/albert.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/work/albert.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/albert.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/albert.html"/></url>
+  <url><loc>https://luciepavlik.cz/prace/pavelkova.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/pavelkova.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/pavelkova.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/work/pavelkova.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/pavelkova.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/pavelkova.html"/></url>
+  <url><loc>https://luciepavlik.cz/prace/jemno.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/jemno.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/jemno.html"/></url>
+  <url><loc>https://luciepavlik.cz/en/work/jemno.html</loc><xhtml:link rel="alternate" hreflang="cs" href="https://luciepavlik.cz/prace/jemno.html"/><xhtml:link rel="alternate" hreflang="en" href="https://luciepavlik.cz/en/work/jemno.html"/></url>
+  <url><loc>https://luciepavlik.cz/ugc/</loc></url>
 </urlset>
