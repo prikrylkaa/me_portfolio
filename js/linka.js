@@ -76,7 +76,7 @@
       var ft = foot.getBoundingClientRect(); deck.aim([(b.left - o.left + m[0] / 2000 * b.width - o.width / 2) / U, 5 - (b.top - o.top + m[1] / 2000 * b.width) / U], 5 - (ft.top - o.top - 22 - (act === 0 ? 0 : 20)) / U);
     }
     var noDeck = function(){ story.classList.add('no-deck', 'ready'); };
-    if (window.Deck) try { deck = Deck($('canvas', story), { deck: 'listky.webp', portrait: 'listek-lucie.webp', t0: 25, onlost: noDeck, onready: function(){ measure(); story.classList.add('ready'); gsap.to(deck, { intro: 1, duration: 2.6, ease: 'power2.out', delay: .1 }); } }); } catch (e) { deck = null; }
+    if (window.Deck) try { deck = Deck($('canvas', story), { deck: 'listky-2.webp', portrait: 'listek-lucie.webp', t0: 25, onlost: noDeck, onready: function(){ measure(); story.classList.add('ready'); gsap.to(deck, { intro: 1, duration: 2.6, ease: 'power2.out', delay: .1 }); } }); } catch (e) { deck = null; }
     if (deck) deck.s = 0; else noDeck();
     measure(); addEventListener('resize', measure); if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
     gsap.ticker.add(function(t, ms){
@@ -96,7 +96,7 @@
   /* ---------- závěr: lístky se vracejí ---------- */
   var end = $('.end canvas'), d2 = null;
   if (end && window.Deck && deck) {
-    ScrollTrigger.create({ trigger: '.end', start: 'top 160%', once: true, onEnter: function(){ try { d2 = Deck(end, { mode: 'ring', deck: 'listky.webp', portrait: 'listek-lucie.webp' }); } catch (e) {} if (d2) { d2.s = 1; d2.intro = 1; } } });
+    ScrollTrigger.create({ trigger: '.end', start: 'top 160%', once: true, onEnter: function(){ try { d2 = Deck(end, { mode: 'ring', deck: 'listky-2.webp', portrait: 'listek-lucie.webp' }); } catch (e) {} if (d2) { d2.s = 1; d2.intro = 1; } } });
     gsap.ticker.add(function(t, ms){ if (!d2 || d2.dead) return; var r = end.getBoundingClientRect(); if (r.top > innerHeight || r.bottom < 0) return; var p = clamp((innerHeight - r.top) / innerHeight); d2.s = 1.35 - p * .35; d2.vis = p; d2.draw(t, Math.min(ms / 1000, .05)); });
   }
 
